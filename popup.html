@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Configuración de Lag Remover</title>
+    <link rel="stylesheet" href="popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="icon.png" alt="Logo" class="logo">
+            <h2>Lag Remover</h2>
+        </div>
+
+        <div class="card">
+            <div class="setting-row">
+                <div class="setting-info">
+                    <label for="enableToggle">Estado de la extensión</label>
+                    <span class="sub-label">Activar o desactivar</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="enableToggle">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="setting-row">
+                <div class="setting-info">
+                    <label for="maxMessages">Mensajes visibles</label>
+                    <span class="sub-label">Cantidad por defecto</span>
+                </div>
+                <input type="number" id="maxMessages" min="1" max="100" value="10">
+            </div>
+        </div>
+
+        <div class="status-msg" id="statusMsg">
+            <span class="check-icon">✓</span> Guardado
+        </div>
+
+        <div class="footer">
+            Creado con ❤️ por <strong>emi2dev</strong>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>

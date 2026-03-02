@@ -1,0 +1,41 @@
+.chatgpt-lag-remover-load-more {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  margin: 20px auto;
+  margin-bottom: 30px;
+  background-color: transparent;
+  color: #ececf1; /* ChatGPT dark mode text color */
+  border: 1px solid #565869; /* Subtle border */
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+  width: max-content;
+  z-index: 100;
+  position: relative;
+}
+
+/* Light mode support */
+@media (prefers-color-scheme: light) {
+  .chatgpt-lag-remover-load-more {
+    color: #353740;
+    border-color: #d9d9e3;
+  }
+}
+
+.chatgpt-lag-remover-load-more:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (prefers-color-scheme: light) {
+  .chatgpt-lag-remover-load-more:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+}
+
+.chatgpt-lag-remover-hidden-message {
+  display: none !important;
+}
